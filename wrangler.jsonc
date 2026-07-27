@@ -12,8 +12,8 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "yan-king-worship-db",
-      "database_id": "54f73b5552fe8ba9d41ecdc4aed645eb"
+      "database_name": "yan-king-online-worship-db",
+      "database_id": "7e2e6a37-4727-4d50-bb8c-dafe491af02d"
     }
   ],
   "observability": {
